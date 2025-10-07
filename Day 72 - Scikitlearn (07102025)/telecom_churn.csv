@@ -1,0 +1,21 @@
+customerID,tenure,monthly_charges,total_charges,contract,internet_service,gender,partner,dependents,phone_service,multiple_lines,churn
+C001,12,29.85,298.5,Month-to-month,DSL,M,No,No,Yes,No,No
+C002,24,56.95,1250.5,One year,Fiber optic,F,Yes,Yes,Yes,Yes,No
+C003,5,70.70,353.5,Month-to-month,Fiber optic,M,No,No,Yes,Yes,Yes
+C004,72,99.65,7200.5,Two year,DSL,F,Yes,No,Yes,No,No
+C005,45,89.10,3900.8,One year,Fiber optic,F,Yes,Yes,Yes,Yes,No
+C006,2,75.20,150.4,Month-to-month,Fiber optic,M,No,No,Yes,Yes,Yes
+C007,8,65.55,524.4,Month-to-month,DSL,F,No,No,Yes,No,No
+C008,60,45.30,2700.6,Two year,DSL,M,Yes,Yes,Yes,No,No
+C009,10,80.25,802.5,Month-to-month,Fiber optic,F,No,No,Yes,Yes,Yes
+C010,15,55.00,825.0,Month-to-month,DSL,F,Yes,No,Yes,No,No
+C011,70,99.90,6993.0,Two year,Fiber optic,M,Yes,Yes,Yes,Yes,No
+C012,5,85.75,428.8,Month-to-month,Fiber optic,F,No,No,Yes,Yes,Yes
+C013,3,60.50,181.5,Month-to-month,DSL,M,No,No,Yes,No,Yes
+C014,22,49.90,1097.8,One year,DSL,F,Yes,Yes,Yes,No,No
+C015,40,74.10,2964.0,One year,Fiber optic,M,Yes,Yes,Yes,Yes,No
+C016,18,69.50,1251.0,Month-to-month,DSL,F,No,No,Yes,No,No
+C017,5,92.30,461.5,Month-to-month,Fiber optic,F,No,No,Yes,Yes,Yes
+C018,72,40.20,2894.4,Two year,DSL,M,Yes,Yes,Yes,No,No
+C019,10,75.55,755.5,Month-to-month,Fiber optic,M,No,No,Yes,Yes,Yes
+C020,55,65.00,3575.0,One year,DSL,F,Yes,Yes,Yes,No,No

@@ -1,0 +1,21 @@
+TransactionID,amount,location,transaction_type,device_type,age,gender,merchant_category,is_foreign,is_online,is_high_risk_country,fraudulent
+T1001,245.6,Mumbai,Purchase,Mobile,34,M,Electronics,No,Yes,No,0
+T1002,1850.0,New York,Withdrawal,Web,45,F,ATM,Yes,Yes,Yes,1
+T1003,520.4,Delhi,Purchase,POS,29,F,Clothing,No,No,No,0
+T1004,999.9,Sydney,Purchase,Mobile,38,M,Jewelry,Yes,Yes,Yes,1
+T1005,75.3,Chennai,Food,POS,26,M,Restaurant,No,No,No,0
+T1006,4100.2,London,Transfer,Web,41,F,Banking,Yes,Yes,Yes,1
+T1007,305.0,Pune,Purchase,Mobile,31,F,Grocery,No,Yes,No,0
+T1008,25000.0,Mumbai,Transfer,Web,54,M,Banking,No,Yes,No,1
+T1009,120.5,Bangalore,Purchase,POS,22,F,Clothing,No,No,No,0
+T1010,580.7,Tokyo,Purchase,Mobile,37,M,Electronics,Yes,Yes,Yes,1
+T1011,68.9,Hyderabad,Food,POS,28,F,Restaurant,No,No,No,0
+T1012,9000.0,Paris,Transfer,Web,49,M,Banking,Yes,Yes,Yes,1
+T1013,310.2,Mumbai,Purchase,POS,33,F,Clothing,No,No,No,0
+T1014,200.0,Delhi,Purchase,Mobile,24,M,Grocery,No,Yes,No,0
+T1015,670.4,Singapore,Purchase,Web,39,F,Jewelry,Yes,Yes,Yes,1
+T1016,85.6,Chennai,Food,POS,27,F,Restaurant,No,No,No,0
+T1017,15000.0,London,Transfer,Web,51,M,Banking,Yes,Yes,Yes,1
+T1018,90.8,Pune,Purchase,Mobile,25,M,Clothing,No,Yes,No,0
+T1019,175.0,Bangalore,Purchase,POS,30,F,Grocery,No,No,No,0
+T1020,5600.0,Dubai,Transfer,Web,46,M,Banking,Yes,Yes,Yes,1

@@ -1,0 +1,21 @@
+transaction_id,amount,location,device_type,time_of_day,user_behavior,transaction_type,fraudulent
+T001,120.50,New York,Mobile,Morning,High,Online,0
+T002,540.00,Los Angeles,Laptop,Evening,Medium,POS,0
+T003,1520.75,Chicago,Tablet,Night,Suspicious,Online,1
+T004,75.25,Houston,Mobile,Afternoon,Low,POS,0
+T005,960.90,Miami,Laptop,Night,High,Online,1
+T006,250.00,Dallas,Mobile,Morning,Medium,POS,0
+T007,1340.30,Seattle,Tablet,Night,Suspicious,Online,1
+T008,85.00,Boston,Laptop,Afternoon,Low,POS,0
+T009,480.45,Denver,Mobile,Evening,Medium,Online,0
+T010,1890.00,Atlanta,Tablet,Night,Suspicious,Online,1
+T011,310.25,New York,Laptop,Morning,High,POS,0
+T012,220.15,Houston,Mobile,Afternoon,Medium,Online,0
+T013,990.40,Miami,Tablet,Night,Suspicious,Online,1
+T014,60.00,Boston,Laptop,Evening,Low,POS,0
+T015,720.75,Chicago,Mobile,Night,High,Online,1
+T016,450.60,Denver,Laptop,Afternoon,Medium,POS,0
+T017,1800.00,Los Angeles,Tablet,Night,Suspicious,Online,1
+T018,275.50,Dallas,Mobile,Morning,Medium,POS,0
+T019,560.00,Seattle,Laptop,Evening,High,Online,0
+T020,1450.80,Miami,Tablet,Night,Suspicious,Online,1
